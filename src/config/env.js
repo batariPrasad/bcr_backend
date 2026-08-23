@@ -4,7 +4,7 @@ dotenv.config();
 export const env = {
   PORT: process.env.PORT || 5000,
   NODE_ENV: process.env.NODE_ENV || 'development',
-  DATABASE_URL: process.env.DATABASE_URL || 'postgres://postgres:postgres@localhost:5432/bcr',
+  DATABASE_URL: process.env.DATABASE_URL || 'postgresql://bcr_user:xrqHWHGjpcSYqiG1Wecq5BLQeHHKu0Xd@dpg-da5d02jbc2fs738kj5pg-a.oregon-postgres.render.com/bcr',
   JWT_SECRET: process.env.JWT_SECRET || 'change-me-in-production',
   JWT_EXPIRES: process.env.JWT_EXPIRES || '7d',
   GOOGLE_MAPS_API_KEY: process.env.GOOGLE_MAPS_API_KEY || '',
